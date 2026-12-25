@@ -1,0 +1,17 @@
+/**
+* @license
+*
+* Font Family: Pecita
+* Designed by: Philippe Cochy
+* URL: https://usemodify.com/fonts/pecita/
+* URL: https://pecita.eu/
+* © Philippe Cochy
+*
+*/
+@font-face {
+  font-family: 'Pecita';
+  src: url('../fonts/Pecita.otf') format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

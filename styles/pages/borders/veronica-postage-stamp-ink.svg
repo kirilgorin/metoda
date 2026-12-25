@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 84 84">
+  <defs>
+    <filter id="ink" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#29302A"/>
+      <feComposite in2="SourceAlpha" operator="in"/>
+    </filter>
+  </defs>
+  <image width="84" height="84" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAYAAAAcaxDBAAAAAXNSR0IArs4c6QAAAclJREFUeF7t20GOwyAQRNFw/0M76xAppVZ/g1H+bGk38Cg78WhmvPxBBQbazWYvQeEQCCooLAC3M6GCwgJwOxMqKCwAtzOhgsICcDsTKigsALczoYLCAnA7EyooLAC3M6GCwgJwOxP6dNDruq5faxxjfBzi0+q7vnhCnwZUXY+gk0D3DhD030G7CaCvnxPd7b/8GdpdMH29oLCooP8GOu93/tpCJyL5rp4ff4YKmo64Ob46IbsP1IQ2AzNfjoOuftVLHqvXI+j0y5p0QGlcUEFTRj7HveVrXrFa0EhUKxC05hWrBY1EtYLjQXe/qeyeH//atHtDu+cXtPYEidWCRqJaAQ66+kMgbXf1egT11TNl0lfPmlCx2lu+CJbKBU1CxXFBi2CpXNAkVBw/HnT3q9/u+fHvobs3tHt+QYuPkFQuaBIqjuOg6UOguL7by+m/tRL09Hf52yNXnMCEFsFS+fGg3f/SSM/obv90AGl8+TO0u2FBpyMVNGV8Gr87QXf3L273qxy/5bsLOv16QeETFFRQWABuZ0IFhQXgdiZUUFgAbmdCBYUF4HYmVFBYAG5nQgWFBeB2JlRQWABuZ0IFhQXgdiZUUFgAbvcGbRWAZOyK79QAAAAASUVORK5CYII=" filter="url(#ink)"/>
+</svg>

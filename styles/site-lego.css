@@ -1,0 +1,26 @@
+/* The same viewport-fixed decoration is shared by the homepage and placeholders. */
+.site-lego,
+body:has(> .site-lego)::after {
+  position: fixed;
+  z-index: 4;
+  inset-inline-end: clamp(.4rem, 1.15vw, .875rem);
+  inset-block-end: clamp(.4rem, 1.15vw, .875rem);
+  inline-size: min(16.49rem, 28vw, calc(26svh * 48.5 / 36.48));
+  block-size: auto;
+  pointer-events: none;
+}
+
+/* Crop the filtered copy to the lettering; leave the LEGO figure untouched. */
+body:has(> .site-lego)::after {
+  content: "";
+  aspect-ratio: 1802 / 873;
+  background: url("../media/under-construction-lego.png") center / 100% 100% no-repeat;
+  clip-path: inset(27% 32% 55% 7%);
+  --lego-outline: #fff5df;
+  --lego-outline-offset: .035rem;
+  filter:
+    drop-shadow(var(--lego-outline-offset) 0 0 var(--lego-outline))
+    drop-shadow(calc(-1 * var(--lego-outline-offset)) 0 0 var(--lego-outline))
+    drop-shadow(0 var(--lego-outline-offset) 0 var(--lego-outline))
+    drop-shadow(0 calc(-1 * var(--lego-outline-offset)) 0 var(--lego-outline));
+}

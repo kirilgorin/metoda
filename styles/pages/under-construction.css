@@ -1,0 +1,100 @@
+@import url("../pecita.css");
+@import url("../nunito.css");
+@import url("../site-lego.css");
+
+.under-construction {
+  background: #fff;
+  color: #23241c;
+  overflow: clip;
+}
+.under-construction body { margin: 0; font: 1rem/1.5 Nunito-Variable, sans-serif; }
+.under-construction *, .under-construction *::before, .under-construction *::after { box-sizing: border-box; }
+.under-construction nav a { color: inherit; }
+.under-construction nav a:hover { text-decoration-thickness: .14em; }
+.under-construction main h1 { font-family: Pecita, cursive; font-weight: normal; line-height: 1.1; }
+
+/* The whole group is centered; one gap separates all four rows. */
+.under-construction main {
+  --scene-width: min(38.0625rem, 94vw, calc(92svh * 609 / 560));
+  position: fixed;
+  inset-inline: 0;
+  inset-block-start: 50%;
+  margin-inline: auto;
+  inline-size: var(--scene-width);
+  transform: translateY(-50%);
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: calc(var(--scene-width) * .0265);
+  z-index: 2;
+}
+
+.under-construction main nav,
+.exit-action {
+  margin-inline-start: 8.5%;
+  font-size: clamp(.75rem, 2.41cqw, 1rem);
+}
+
+.under-construction main h1 {
+  margin: 0;
+  padding-inline-start: 8.5%;
+  font-size: 13.14cqw;
+  white-space: nowrap;
+}
+.under-construction main h1 > span { display: inline-block; }
+
+.exit-art {
+  justify-self: center;
+  inline-size: 43.36%;
+  aspect-ratio: 48.5 / 40.32;
+}
+.exit-art img,
+.exit-dock img,
+.exit-play img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.exit-art img { object-position: 62% 50%; }
+
+.exit-action {
+  display: grid;
+  grid-template-columns: 17.586% minmax(0, 1fr);
+  column-gap: 2.562cqw;
+  align-items: center;
+}
+.exit-play {
+  display: block;
+  aspect-ratio: 18 / 13.92;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.exit-recording-note {
+  max-inline-size: 24rem;
+  margin: 0;
+  line-height: 1.45;
+}
+/* Reserve the same space before the first click; no artwork jumps. */
+.exit-recording-note[hidden] { display: block; visibility: hidden; }
+.exit-recording-note em { font-family: Nunito-VariableItalic, Nunito-Variable, sans-serif; }
+
+.exit-dock {
+  --dock-gap: clamp(.4rem, 1.15vw, .875rem);
+  --dock-width: min(38.8vw, 16.49rem);
+  --dock-ratio: calc(48.5 / 36.48);
+  position: fixed;
+  z-index: 1;
+  inline-size: min(var(--dock-width), 28vw, calc(26svh * var(--dock-ratio)));
+  aspect-ratio: var(--dock-ratio);
+  pointer-events: none;
+}
+.exit-dock--top-left {
+  --dock-width: min(23.8vw, 10.115rem);
+  --dock-ratio: calc(29.75 / 14.688);
+  top: 0;
+  left: 0;
+}
+.exit-dock--top-right { top: var(--dock-gap); right: var(--dock-gap); }

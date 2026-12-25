@@ -1,0 +1,267 @@
+@import url('pecita.css');
+@import url('nunito.css');
+
+@import url('lora.css');
+@import url('site-lego.css');
+
+/**
+* @license
+*
+* Font Family: Comic-cat
+* Designed by: Vitaly Lazarenko
+* URL: https://www.behance.net/gallery/119157709/Comic-CAT-Free-Font-Cyrillic-and-Latin
+* © Vitaly Lazarenko
+*
+*/
+@font-face {
+  font-family: 'Comic-cat';
+  src: url('../fonts/Comic_CAT.otf') format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+:root {
+  --ink: #23241c;
+  --branch-ink: #23241c;
+  --branch-idle-opacity: 0.52;
+  --branch-fade: 180ms ease;
+  --paper: #F7F2E9;
+  color-scheme: light;
+  font-family: Nunito, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* A fixed-width footer can scroll horizontally without moving the first-screen composition. */
+html:has(> body > main#top),
+body:has(> main#top) {
+  background: #fff;
+}
+
+body:has(> main#top) {
+  min-width: 60rem;
+}
+
+/* Keep the original composition within the first screen. */
+main#top {
+  position: sticky;
+  left: 0;
+  isolation: isolate;
+  overflow: clip;
+  width: min(100%, 100vw);
+  height: 100vh;
+  height: 100dvh;
+  background-image: url("../media/sunflowers.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.home-footer {
+  --footer-width: 60rem;
+  --footer-height: 7.75rem;
+  /* Four rows of 31 CSS pixels on the smooth Instax writing area. */
+  block-size: var(--footer-height);
+  display: flex;
+  align-items: center;
+  background: #fff url("../media/instax-footer.jpg") center bottom / 90rem 150% repeat-x;
+}
+
+.footer-layout {
+  position: relative;
+  flex: none;
+  width: var(--footer-width);
+  height: var(--footer-height);
+  /* The collage starts at the left edge; the home script centers the link cluster on narrow screens. */
+  margin-inline-start: 0;
+}
+
+.site-signature {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  font-size: 1.5rem;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.text-branch {
+  cursor: pointer;
+  pointer-events: visiblePainted;
+  text-decoration: none;
+  color: inherit;
+}
+
+.text-branch:link,
+.text-branch:visited,
+.text-branch:hover,
+.text-branch:focus,
+.text-branch:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.text-branch:focus {
+  outline: none;
+}
+
+.text-branch__label {
+  fill: var(--branch-ink);
+  font-family: Pecita, cursive;
+  font-size: calc(0.1em * var(--branch-scale, 1));
+  pointer-events: visiblePainted;
+}
+
+.text-branch__label {
+  font-feature-settings: "calt" 1, "liga" 1;
+  font-kerning: normal;
+  opacity: var(--branch-idle-opacity);
+  transition: opacity var(--branch-fade), font-size var(--branch-fade);
+}
+
+.text-branch.is-grown .text-branch__label {
+  opacity: 1;
+  font-size: calc(0.116em * var(--branch-scale, 1));
+}
+
+.person-zone {
+  cursor: pointer;
+  pointer-events: visiblePainted;
+  text-decoration: none;
+}
+
+.person-zone__tint,
+.person-zone__label {
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.person-zone__tint {
+  pointer-events: visiblePainted;
+}
+
+.person-zone__label {
+  fill: var(--paper);
+  font-family: 'Comic-cat', sans-serif;
+  font-size: 1.3px;
+  stroke: var(--ink);
+  stroke-width: 0.12em;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+  pointer-events: none;
+}
+
+.person-zone:nth-child(1) .person-zone__label,
+.person-zone:nth-child(4) .person-zone__label {
+  fill: var(--ink);
+}
+
+.person-zone:hover .person-zone__label,
+.person-zone:focus-visible .person-zone__label {
+  fill: var(--paper);
+}
+
+.person-zone:hover .person-zone__tint,
+.person-zone:hover .person-zone__label,
+.person-zone:focus-visible .person-zone__tint,
+.person-zone:focus-visible .person-zone__label {
+  opacity: 1;
+}
+
+.person-zone:focus-visible .person-zone__label {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .person-zone__tint,
+  .person-zone__label {
+    transition: none;
+  }
+
+  .text-branch__label {
+    transition: none;
+  }
+}
+
+.metoda-download {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  line-height: 0;
+  --badge-frame-width: .625rem;
+}
+
+.metoda-download[hidden] { display: none; }
+.metoda-download img { display: block; image-rendering: pixelated; }
+.metoda-download__filters { position: absolute; pointer-events: none; }
+.metoda-download__ink { flood-color: var(--branch-ink); }
+
+/* I Made a Thing, Broider export (Max Bittker): https://maxbittker.github.io/broider/ — original 28-pixel slices. */
+.metoda-download::after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--badge-frame-width));
+  border: var(--badge-frame-width) solid transparent;
+  border-image: url("../media/buttons/metoda-frame.png") 28 / var(--badge-frame-width) round;
+  opacity: var(--branch-idle-opacity);
+  transition: opacity var(--branch-fade);
+  filter: url(#metoda-frame-ink);
+  image-rendering: pixelated;
+  /* The visible frame belongs to the download link. */
+  pointer-events: auto;
+}
+
+.metoda-download:hover::after,
+.metoda-download:focus-visible::after { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .metoda-download::after { transition: none; }
+}
+
+.footer-draggable {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.footer-draggable.is-displaced { z-index: 3; }
+.footer-draggable.is-dragging { cursor: grabbing; z-index: 3; }
+
+/* Veronica Postage Stamp: PNG supplied as a CSS export; original nine-slice values. */
+.veronica-postage-stamp,
+.footer-layout img[src$="/brain-tabs.jpeg"] {
+  --stamp-width: 1.75rem;
+  border: var(--stamp-width) solid transparent;
+  border-image: url("pages/borders/veronica-postage-stamp.png") 28 / var(--stamp-width) / 0 round;
+}
+
+/* The postage stamp fits inside the existing draggable footprint. */
+.footer-layout img[src$="/brain-tabs.jpeg"] {
+  --stamp-width: .4375rem;
+  border-image-source: url("pages/borders/veronica-postage-stamp-ink.svg");
+  aspect-ratio: 735 / 883;
+  object-fit: cover;
+}
+
+/* Film Reel Two (Broider original, see the workshop border source notes). */
+.footer-layout img[src$="larisa%27s-army.gif"],
+.footer-layout img[src$="larisa's-army.gif"] {
+  border: .4375rem solid transparent;
+  border-image: url("pages/borders/filmreeltwo.png") 28 / .4375rem / 0 round;
+  aspect-ratio: 220 / 124;
+  object-fit: cover;
+}
