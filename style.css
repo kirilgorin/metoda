@@ -1,0 +1,13 @@
+@import url('nunito.css');
+
+:root {
+	font-family: Nunito-Light, sans-serif;
+}
+
+body {
+	background-color: #e2e3de;
+}
+
+p {
+	color: #3e2e27
+}
