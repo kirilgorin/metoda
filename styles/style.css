@@ -203,3 +203,7 @@ sup {
     line-height: 0;
     color: var(--hover);
 }
+
+.line-through {
+    text-decoration: line-through dashed var(--text);
+}
