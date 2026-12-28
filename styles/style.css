@@ -197,8 +197,8 @@ sup {
 }
 
 #kiefer::after {
-    content: "Kiefer→";
-    font-size: 0.8rem;
+    content: "⥿kiefer→";
+    font-size: 1.25rem;
     font-family: inherit;
     line-height: 0;
     color: var(--hover);
