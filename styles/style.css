@@ -19,6 +19,27 @@ body {
 	color: var(--text-color);
 }
 
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 67fr) minmax(0, 80fr);
+    column-gap: calc(100% * 10 / 157);
+}
+
+.grid > aside {
+    display: grid;
+    align-items: center;
+    min-height: calc(100dvh - 16px);
+}
+
+
+.grid > aside > img {
+    display: block;
+    width: 100%;
+    max-height: calc(100dvh - 16px);
+    object-fit: cover;
+    object-position: top;
+}
+
 .clt * {
     font-family: 'IosevkaSlab-Thin';
     font-weight: 100;
@@ -168,4 +189,17 @@ sup {
 #dream > span {
     white-space: nowrap;
     font-size: 1.7rem;
+}
+
+.biggy-to-button {
+    width: 88px;
+    height: 31px;
+}
+
+#kiefer::after {
+    content: "Kiefer→";
+    font-size: 0.8rem;
+    font-family: inherit;
+    line-height: 0;
+    color: var(--hover);
 }
