@@ -1,0 +1,17 @@
+/*license*/
+
+@font-face {
+  font-family: 'Iosevka-Slab-Thin';
+  src: url('fonts/Iosevka-Slab-Thin.ttc') format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Iosevka-Slab-Bold';
+  src: url('fonts/Iosevka-Slab-Bold.ttc') format("opentype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
