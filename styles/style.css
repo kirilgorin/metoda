@@ -14,12 +14,14 @@
 
 body {
 	background-color: var(--background);
-	font-family: Nunito;
+	font-family: 'Nunito-Regular';
+	font-weight: 400;
 	color: var(--text-color);
 }
 
 .clt * {
-    font-family: Iosevka-Slab-Thin;
+    font-family: 'IosevkaSlab-Thin';
+    font-weight: 100;
 }
 
 /*  taken from kqr at https://entropicthoughts.com/draw-a-tree-structure-with-only-css
@@ -129,6 +131,7 @@ sup {
 }
 
 #email {
+    font-family: 'IosevkaSlab-ThinItalic';
     font-style: italic;
 }
 
@@ -143,11 +146,13 @@ sup {
 
 #ai {
     color: red;
-    font-family: Iosevka-Slab-Bold;
+    font-family: 'IosevkaSlab-Bold';
+    font-weight: 700;
 }
 
 #exit {
-    font-family: Iosevka-Slab-Bold;
+    font-family: 'IosevkaSlab-Bold';
+    font-weight: 700;
     display: inline;
     color: white;
     background: green;
@@ -156,7 +161,8 @@ sup {
 }
 
 #dream {
-    font-family: Nunito;
+    font-family: 'Nunito-Light';
+    font-weight: 300;
 }
 
 #dream > span {

@@ -1,17 +1,39 @@
-/*license*/
+/**
+* @license
+*
+* Font Family: Iosevka Slab
+* Designed by: Belleve Invis
+* URL: https://typeof.net/Iosevka/
+* Git: https://github.com/be5invis/Iosevka/
+* © 2015–2026 Belleve Invis
+*
+* Nunito Light
+* Nunito Regular
+*/
 
 @font-face {
-  font-family: 'Iosevka-Slab-Thin';
-  src: url('fonts/Iosevka-Slab-Thin.ttc') format("opentype");
-  font-weight: normal;
-  font-style: normal;
+  font-family: 'IosevkaSlab-Thin';
   font-display: swap;
+  font-weight: 100;
+  font-stretch: normal;
+  font-style: normal;
+  src: url('fonts/Iosevka/IosevkaSlab-Thin.woff2') format('woff2');
 }
 
 @font-face {
-  font-family: 'Iosevka-Slab-Bold';
-  src: url('fonts/Iosevka-Slab-Bold.ttc') format("opentype");
-  font-weight: bold;
-  font-style: normal;
+  font-family: 'IosevkaSlab-ThinItalic';
   font-display: swap;
+  font-weight: 100;
+  font-stretch: normal;
+  font-style: italic;
+  src: url('fonts/Iosevka/IosevkaSlab-ThinItalic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'IosevkaSlab-Bold';
+  font-display: swap;
+  font-weight: 700;
+  font-stretch: normal;
+  font-style: normal;
+  src: url('fonts/Iosevka/IosevkaSlab-Bold.woff2') format('woff2');
 }
