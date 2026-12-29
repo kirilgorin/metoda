@@ -38,7 +38,7 @@ footer > p {
     align-self: stretch;
     width: 100%;
     object-fit: contain;
-    object-position: center;
+    object-position: right center;
 }
 
 @media (max-width: 850px) {
