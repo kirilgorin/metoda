@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+	<title>All logs in the metoda</title>
+	<id>https://metoda.neocities.org/</id>
+	<updated>2026-12-29T19:00:00+07:00</updated>
+	<author>
+		<name>Kirill Gorin</name>
+		<email>kiril.gorin@gmail.com</email>
+	</author>
+	<link href="https://metoda.neocities.org/atom.xml" rel="self" type="application/atom+xml"/>
+
+	<entry>
+		<id>https://metoda.neocities.org/ru/fiction/я-научился-мурчать/index.html</id>
+		<title>(«Я научился мурчать...»)</title>
+		<updated>2026-12-29T19:00:00+07:00</updated>
+		<link href="https://metoda.neocities.org/ru/fiction/я-научился-мурчать/index.html"/>
+		<content type="html"><![CDATA[
+		Я научился мурчать<br>
+		И могу этому научить другого,<br>
+		Если меня попросите,<br>
+		Если это будет достаточно дружелюбная просьба,<br>
+		Если верите в меня,<br>
+		Если верите, что мурчать человеку возможно,<br>
+		Если приветливы, как та пара на Voyager,<br>
+		То из этого может что-то получиться.
+		]]></content>
+	</entry>
+</feed>

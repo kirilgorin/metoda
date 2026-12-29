@@ -9,7 +9,6 @@
     --background: #e2e3de;
     --hover: #0000ee;
     --visited: #551a8b;
-    --exit-margin: 2em;
 }
 
 body {
@@ -17,27 +16,6 @@ body {
 	font-family: 'Nunito-Regular';
 	font-weight: 400;
 	color: var(--text-color);
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: minmax(0, 67fr) minmax(0, 80fr);
-    column-gap: calc(100% * 10 / 157);
-}
-
-.grid > aside {
-    display: grid;
-    align-items: center;
-    min-height: calc(100dvh - 16px);
-}
-
-
-.grid > aside > img {
-    display: block;
-    width: 100%;
-    max-height: calc(100dvh - 16px);
-    object-fit: cover;
-    object-position: top;
 }
 
 .clt * {
@@ -80,27 +58,22 @@ body {
     height: 8px;
 }
 
-.clt li:has(> #index)::before {
+.clt li:has(> .index)::before {
     border-top: 0.02em dashed var(--text);
     top: 9px;
     width: 8px;
     height: 0;
 }
 
-.clt li:has(> #index)::after {
+.clt li:has(> .index)::after {
     border-left: 0.02em dashed var(--text);
     height: 100%;
     width: 0px;
     top: -10px;
 }
 
-.clt li:has(> #exit) {
-    margin-top: var(--exit-margin);
-}
-
-.clt li:has(> #exit)::after {
-    top: calc(2px - var(--exit-margin));
-    height: calc(8px + var(--exit-margin));
+footer > p {
+   margin-bottom: 0;
 }
 
 a {
@@ -116,7 +89,8 @@ a:visited {
     text-decoration-color: var(--visited);
 }
 
-a[href^="http"]:after {
+a[href^="http"]:not(:where(#null-ring ~ a))::after
+ {
   content: "⥿";
   vertical-align: super;
   font-size: 1.25rem;
@@ -125,7 +99,7 @@ a[href^="http"]:after {
   color: var(--hover);
 }
 
-a[href^="https://metoda.neocities.org/"]:after {
+a[href^="https://metoda.neocities.org/"]::after {
   content: "❒";
   vertical-align: super;
   font-size: 0.75em;
@@ -134,7 +108,7 @@ a[href^="https://metoda.neocities.org/"]:after {
   color: var(--hover);
 }
 
-a[download]:after {
+a[download]::after {
     content: "✄";
     vertical-align: super;
     font-size: 1.1em;
@@ -147,48 +121,9 @@ a:visited::after {
     color: var(--visited);
 }
 
+/* Сомнительно, но окей*/
 sup {
     line-height: 0;
-}
-
-#email {
-    font-family: 'IosevkaSlab-ThinItalic';
-    font-style: italic;
-}
-
-#email::after {
-    content: "✌︎";
-    vertical-align: super;
-    font-size: 1.1em;
-    font-family: inherit;
-    line-height: 0;
-    color: var(--hover);
-}
-
-#ai {
-    color: red;
-    font-family: 'IosevkaSlab-Bold';
-    font-weight: 700;
-}
-
-#exit {
-    font-family: 'IosevkaSlab-Bold';
-    font-weight: 700;
-    display: inline;
-    color: white;
-    background: green;
-    box-shadow: inset 0 0 0 0.02em #000;
-    padding: 0.2em;
-}
-
-#dream {
-    font-family: 'Nunito-Light';
-    font-weight: 300;
-}
-
-#dream > span {
-    white-space: nowrap;
-    font-size: 1.7rem;
 }
 
 .biggy-to-button {
@@ -196,9 +131,19 @@ sup {
     height: 31px;
 }
 
-#kiefer::after {
-    content: "⥿kiefer→";
-    font-size: 1.25rem;
+.biggy-to-pictogram {
+    width: 1.5rem;
+}
+
+.email {
+    font-family: 'IosevkaSlab-ThinItalic';
+    font-style: italic;
+}
+
+.email::after {
+    content: "✌︎";
+    vertical-align: super;
+    font-size: 1.1em;
     font-family: inherit;
     line-height: 0;
     color: var(--hover);
