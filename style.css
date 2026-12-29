@@ -40,8 +40,6 @@ footer {
     }
 
     body {
-    display: grid;
-    min-height: calc(100dvh - 16px);
         grid-template-columns: 1fr;
     }
 }
@@ -101,4 +99,9 @@ footer {
 
 #lastfm {
     width: 4rem;
+}
+
+p:has(> #null-ring) {
+    margin-bottom: 0;
+    text-align: center;
 }

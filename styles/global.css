@@ -15,7 +15,7 @@ body {
 	background-color: var(--background);
 	font-family: 'Nunito-Regular';
 	font-weight: 400;
-	color: var(--text-color);
+	color: var(--text);
 }
 
 .clt * {
@@ -58,18 +58,9 @@ body {
     height: 8px;
 }
 
-.clt li:has(> .index)::before {
-    border-top: 0.02em dashed var(--text);
-    top: 9px;
-    width: 8px;
-    height: 0;
-}
-
-.clt li:has(> .index)::after {
-    border-left: 0.02em dashed var(--text);
-    height: 100%;
-    width: 0px;
-    top: -10px;
+.clt ul > li:has(> .index)::after {
+    top: -24px;
+    height: calc(24px + 9px);
 }
 
 footer > p {
