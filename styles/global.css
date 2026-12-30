@@ -40,18 +40,33 @@ body {
     left: -12px;
 }
 
+.clt {
+    --thickness: 0.3px;
+    --dash: 3px;
+    --gap: 3px;
+    --branch: #8d6356;
+}
+
 .clt li::before {
-    border-top: 0.02em dashed var(--text);
     top: 9px;
     width: 8px;
-    height: 0;
+    height: var(--thickness);
+    background: repeating-linear-gradient(
+        to right,
+        var(--branch) 0 var(--dash),
+        transparent var(--dash) calc(var(--dash) + var(--gap))
+    );
 }
 
 .clt li::after {
-    border-left: 0.02em dashed var(--text);
-    height: 100%;
-    width: 0px;
     top: 2px;
+    width: var(--thickness);
+    height: 100%;
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--branch) 0 var(--dash),
+        transparent var(--dash) calc(var(--dash) + var(--gap))
+    );
 }
 
 .clt ul > li:last-child::after {

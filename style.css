@@ -1,156 +1,110 @@
-@import url('nunito.css');
-
-@import url('pecita.css');
-
-@import url('iosevka.css');
-
 :root {
-    --text: #3e2e27;
-    --background: #e2e3de;
-    --hover: #0000ee;
-    --visited: #551a8b;
+    --exit-margin: 2em;
 }
 
 body {
-	background-color: var(--background);
-	font-family: 'Nunito-Regular';
-	font-weight: 400;
-	color: var(--text);
+    display: grid;
+    min-height: calc(100dvh - 16px);
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 67fr) minmax(0, 80fr);
+    column-gap: calc(100% * 10 / 157);
 }
 
-.clt * {
+.intro-grid {
+    display: grid;
+    grid-area: 1 / 1 / 3 / -1;
+    grid-template-columns: subgrid;
+    grid-template-rows: subgrid;
+}
+
+main {
+    grid-area: 2 / 1;
     font-family: 'IosevkaSlab-Thin';
-    font-weight: 100;
 }
 
-/*  taken from kqr at https://entropicthoughts.com/draw-a-tree-structure-with-only-css
-    thanks to https://iwillneverbehappy.neocities.org/ */
-.clt, .clt ul, .clt li {
-     position: relative;
+footer {
+    grid-column: 1 / -1;
 }
 
-.clt ul {
-    list-style: none;
-    padding-left: 32px;
+footer > p {
+    margin-bottom: 0;
+    text-align: center;
 }
 
-.clt li::before, .clt li::after {
-    content: "";
-    position: absolute;
-    left: -12px;
+
+.intro-image {
+    grid-area: 1 / 2 / 3 / 3;
+    contain: size;
+    align-self: stretch;
+    width: 100%;
+    object-fit: contain;
+    object-position: right center;
 }
 
-.clt {
-    --thickness: 0.3px;
-    --dash: 3px;
-    --gap: 3px;
-    --branch: #8d6356;
+@media (max-width: 850px) {
+    .intro-image {
+        display: none;
+    }
+
+    body {
+        grid-template-columns: 1fr;
+    }
 }
 
-.clt li::before {
-    top: 9px;
-    width: 8px;
-    height: var(--thickness);
-    background: repeating-linear-gradient(
-        to right,
-        var(--branch) 0 var(--dash),
-        transparent var(--dash) calc(var(--dash) + var(--gap))
-    );
+.clt li:has(> #exit) {
+    margin-top: var(--exit-margin);
 }
 
-.clt li::after {
-    top: 2px;
-    width: var(--thickness);
-    height: 100%;
-    background: repeating-linear-gradient(
-        to bottom,
-        var(--branch) 0 var(--dash),
-        transparent var(--dash) calc(var(--dash) + var(--gap))
-    );
+.clt li:has(> #exit)::after {
+    top: calc(2px - var(--exit-margin));
+    height: calc(8px + var(--exit-margin));
 }
 
-.clt ul > li:last-child::after {
-    height: 8px;
+#stop-ai {
+    color: red;
+    font-family: 'IosevkaSlab-Bold';
+    font-weight: 700;
 }
 
-.clt ul > li:has(> .index)::after {
-    top: -24px;
-    height: calc(24px + 9px);
-}
-
-a {
-    color: var(--text);
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline var(--hover);
-}
-
-a:visited {
-    text-decoration-color: var(--visited);
-}
-
-a[href^="http"]:not(footer *)::after
- {
-  content: "⥿";
-  vertical-align: super;
-  font-size: 1.25rem;
-  font-family: inherit;
-  line-height: 0;
-  color: var(--hover);
-}
-
-a[href^="https://metoda.neocities.org/"]:not(footer *)::after {
-  content: "❒";
-  vertical-align: super;
-  font-size: 0.75em;
-  font-family: inherit;
-  line-height: 0;
-  color: var(--hover);
-}
-
-a[download]:not(footer *)::after {
-    content: "✄";
+#stop-ai::after {
+    content: "❒";
     vertical-align: super;
-    font-size: 1.1em;
+    font-size: 0.75em;
     font-family: inherit;
     line-height: 0;
     color: var(--hover);
 }
 
-a:visited::after {
-    color: var(--visited);
+#exit {
+    font-family: 'IosevkaSlab-Bold';
+    font-weight: 700;
+    display: inline;
+    color: white;
+    background: green;
+    box-shadow: inset 0 0 0 0.02em #000;
+    padding: 0.2em;
 }
 
-/* Сомнительно, но окей*/
-sup {
-    line-height: 0;
+#dream {
+    margin-top: 0;
+    font-family: 'Nunito-Light';
+    font-weight: 300;
 }
 
-.biggy-to-button {
-    width: 88px;
-    height: 31px;
+#dream > span {
+    font-family: 'IosevkaSlab-Thin';
+    white-space: nowrap;
+    font-size: 1.7rem;
 }
 
-.biggy-to-pictogram {
-    width: 1.5rem;
-}
-
-.email {
-    font-family: 'IosevkaSlab-ThinItalic';
-    font-style: italic;
-}
-
-.email:not(footer *)::after {
-    content: "✌︎";
-    vertical-align: super;
-    font-size: 0.9rem;
+#intro-kiefer::after {
+    content: "⥿kiefer→";
+    font-size: 1.25rem;
     font-family: inherit;
     line-height: 0;
     color: var(--hover);
 }
 
-.line-through {
-    text-decoration: line-through dashed var(--text);
+#lastfm {
+    width: 4rem;
 }
