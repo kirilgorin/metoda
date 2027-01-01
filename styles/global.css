@@ -125,7 +125,7 @@ a:hover {
 }
 
 a:visited {
-    text-decoration-color: underline var(--visited);
+    text-decoration: underline var(--visited);
 }
 
 a[href^="http"]:not(footer *)::after {

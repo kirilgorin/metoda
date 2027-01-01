@@ -54,6 +54,10 @@ footer > p {
     font-weight: 700;
 }
 
+#stop-ai::after {
+    color: red;
+}
+
 #dream {
     margin-top: 0;
     font-family: 'Nunito-Light';

@@ -1,0 +1,85 @@
+body {
+    --exit-text: #f4f8f4;
+    display: grid;
+    min-height: calc(100dvh - 16px);
+    background-color: darkgreen;
+}
+
+body * {
+    color: var(--exit-text)
+}
+
+header {
+    grid-area: 1 / 1;
+    place-self: start;
+}
+
+.clt {
+    --exit-branch: var(--exit-text);
+}
+
+.clt li::before {
+    background: repeating-linear-gradient(
+        to right,
+        var(--exit-branch) 0 var(--dash),
+        transparent var(--dash) calc(var(--dash) + var(--gap))
+    );
+}
+
+.clt li::after {
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--exit-branch) 0 var(--dash),
+        transparent var(--dash) calc(var(--dash) + var(--gap))
+    );
+}
+
+main {
+    grid-area: 1 / 1;
+    place-self: center;
+    max-width: 90%;
+}
+
+p {
+    font-family: Barlow Condensed, IBM Plex Sans Condensed, Roboto Condensed, Helvetica, Noto, Inter, Arimo, IBM Plex Sans, sans-serif;
+    font-weight: 300;
+    font-size: 1.5em;
+    line-height: 2;
+    text-wrap: balance;
+}
+
+article a {
+    font-weight: 700;
+    display: inline-flex;
+    place-items: center;
+    white-space: nowrap;
+}
+
+a:hover {
+    text-decoration: underline var(--exit-text);
+}
+
+a:visited {
+    text-decoration-color: underline var(--visited);
+}
+
+a[href^="http"]:not(footer *)::after {
+    color: var(--exit-text);
+}
+
+a[href^="https://metoda.neocities.org/"]:not(footer *)::after {
+    color: var(--exit-text);
+}
+
+#exit:hover {
+    text-decoration: none;
+}
+
+#exit::after {
+    display: none;
+}
+
+img {
+    height: 2em;
+    margin-left: 0.5ch;
+}
