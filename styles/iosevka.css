@@ -31,6 +31,33 @@
 }
 
 @font-face {
+	font-family: 'IosevkaSlab-Light';
+	font-display: swap;
+	font-weight: 300;
+	font-stretch: normal;
+	font-style: normal;
+	src: url('fonts/Iosevka/IosevkaSlab-Light.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'IosevkaSlab-LightItalic';
+	font-display: swap;
+	font-weight: 300;
+	font-stretch: normal;
+	font-style: italic;
+	src: url('fonts/Iosevka/IosevkaSlab-LightItalic.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'IosevkaSlab-Extended';
+	font-display: swap;
+	font-weight: 400;
+	font-stretch: expanded;
+	font-style: normal;
+	src: url('fonts/Iosevka/IosevkaSlab-Extended.woff2') format('woff2');
+}
+
+@font-face {
   font-family: 'IosevkaSlab-Bold';
   font-display: swap;
   font-weight: 700;

@@ -13,6 +13,6 @@ _metoda_ also has a [legacy version](https://github.com/kirilgorin/metoda-legacy
 Partly because of this as well I made a [sIFa declaration](https://github.com/kirilgorin/metoda/edit/main/README.md#:~:text=sIfA%2DFigure%2D-,2026,-%2D12%2D28.svg).
 
 ---
-\* _[mostly handmade](https://brainmade.org/)_
+\* _[mostly handmade: approx ~90 %](https://brainmade.org/)_
 
 Copyright © 2026 Kirill Gorin
