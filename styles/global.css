@@ -47,7 +47,7 @@ body {
 }
 
 .clt li::before {
-    top: 9px;
+    top: var(--branch-y, 9px);
     width: 8px;
     height: var(--thickness);
     background: repeating-linear-gradient(
@@ -69,7 +69,7 @@ body {
 }
 
 .clt ul > li:last-child::after {
-    height: 8px;
+    height: calc(var(--branch-y, 9px) + var(--thickness) - 2px);
 }
 
 .clt ul > li:has(> .index)::after {
@@ -164,6 +164,10 @@ sup {
     line-height: 0;
 }
 
+.biggy-to-thumbnail {
+    width: 4rem;
+}
+
 .biggy-to-button {
     width: 88px;
     height: 31px;
@@ -190,4 +194,10 @@ sup {
 
 .line-through {
     text-decoration: line-through dashed var(--text);
+}
+
+.button-border {
+    border-width: var(--thickness);
+    border-color: var(--text);
+    border-style: dashed;
 }

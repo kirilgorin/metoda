@@ -71,7 +71,7 @@ footer > p {
 }
 
 #intro-kiefer::after {
-    content: "⥿kiefer→";
+    content: "⥿kiefer";
     font-size: 1.25rem;
     font-family: inherit;
     line-height: 0;
@@ -82,6 +82,10 @@ footer > p {
     color: var(--visited);
 }
 
-#lastfm {
-    width: 4rem;
+img.biggy-to-thumbnail {
+    vertical-align: middle;
+}
+
+.clt li:has(> a > .biggy-to-thumbnail) {
+    --branch-y: 50%;
 }
